@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>马年求签 | 易经占卜 | 新年运势</title>
+    <link rel="stylesheet" href="static/style.css">
+</head>
+<body>
+    <!-- 背景星星和装饰 -->
+    <div class="stars-container">
+        <div class="star star-1"></div>
+        <div class="star star-2"></div>
+        <div class="star star-3"></div>
+        <div class="star star-4"></div>
+        <div class="star star-5"></div>
+        <div class="star star-6"></div>
+        <div class="star star-7"></div>
+        <div class="star star-8"></div>
+        <div class="star star-9"></div>
+        <div class="star star-10"></div>
+        <div class="star star-11"></div>
+        <div class="star star-12"></div>
+        <div class="star star-13"></div>
+        <div class="star star-14"></div>
+        <div class="star star-15"></div>
+    </div>
+
+    <!-- 流星效果 -->
+    <div class="shooting-star shooting-star-1"></div>
+    <div class="shooting-star shooting-star-2"></div>
+    <div class="shooting-star shooting-star-3"></div>
+
+    <!-- 主容器 -->
+    <div class="main-container">
+        <!-- 标题区域 -->
+        <header class="header">
+            <div class="horse-icon">
+                <svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+                    <!-- 火焰纹样 -->
+                    <defs>
+                        <linearGradient id="fireGradient" x1="0%" y1="100%" x2="0%" y2="0%">
+                            <stop offset="0%" style="stop-color:#ff6b35;stop-opacity:1" />
+                            <stop offset="50%" style="stop-color:#f7931e;stop-opacity:1" />
+                            <stop offset="100%" style="stop-color:#ffcc00;stop-opacity:1" />
+                        </linearGradient>
+                        <linearGradient id="goldGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+                            <stop offset="0%" style="stop-color:#ffd700;stop-opacity:1" />
+                            <stop offset="100%" style="stop-color:#b8860b;stop-opacity:1" />
+                        </linearGradient>
+                        <filter id="glow">
+                            <feGaussianBlur stdDeviation="2" result="coloredBlur"/>
+                            <feMerge>
+                                <feMergeNode in="coloredBlur"/>
+                                <feMergeNode in="SourceGraphic"/>
+                            </feMerge>
+                        </filter>
+                    </defs>
+
+                    <!-- 马的剪影 -->
+                    <path class="horse-body" d="M50,140 L60,130 L70,135 L80,128 L90,132 L100,125 L110,130 L120,123 L130,128 L140,120 L150,125 L155,115 L150,105 L145,95 L140,85 L130,80 L125,70 L115,65 L105,70 L100,60 L90,55 L80,60 L75,50 L65,55 L60,45 L50,50 L45,60 L40,70 L35,80 L30,90 L35,100 L30,110 L35,120 L40,130 L50,140 Z"
+                          fill="url(#goldGradient)" filter="url(#glow)"/>
+
+                    <!-- 马鬃 -->
+                    <path d="M100,60 Q95,50 100,40 Q105,30 100,25 M110,65 Q110,50 115,40 Q120,30 115,25 M120,70 Q125,55 130,45 Q135,35 130,30"
+                          stroke="url(#fireGradient)" stroke-width="3" fill="none" filter="url(#glow)"/>
+
+                    <!-- 马尾 -->
+                    <path d="M30,90 Q15,95 10,110 Q5,125 15,135 M30,100 Q18,105 12,120 Q8,135 15,145"
+                          stroke="url(#fireGradient)" stroke-width="3" fill="none" filter="url(#glow)"/>
+
+                    <!-- 马腿 -->
+                    <path d="M60,140 L58,170 M75,140 L73,175 M90,140 L88,165 M105,140 L103,178"
+                          stroke="url(#goldGradient)" stroke-width="4" fill="none" filter="url(#glow)"/>
+
+                    <!-- 马蹄 -->
+                    <ellipse cx="58" cy="172" rx="5" ry="3" fill="url(#goldGradient)" filter="url(#glow)"/>
+                    <ellipse cx="73" cy="177" rx="5" ry="3" fill="url(#goldGradient)" filter="url(#glow)"/>
+                    <ellipse cx="88" cy="167" rx="5" ry="3" fill="url(#goldGradient)" filter="url(#glow)"/>
+                    <ellipse cx="103" cy="180" rx="5" ry="3" fill="url(#goldGradient)" filter="url(#glow)"/>
+
+                    <!-- 火焰装饰 -->
+                    <path class="flame flame-1" d="M160,60 Q155,50 160,35 Q165,20 160,10"
+                          stroke="url(#fireGradient)" stroke-width="2" fill="none"/>
+                    <path class="flame flame-2" d="M170,55 Q165,45 170,30 Q175,15 170,5"
+                          stroke="url(#fireGradient)" stroke-width="2" fill="none"/>
+                    <path class="flame flame-3" d="M180,50 Q175,40 180,25 Q185,10 180,0"
+                          stroke="url(#fireGradient)" stroke-width="2" fill="none"/>
+
+                    <!-- 太极图案装饰 -->
+                    <g transform="translate(30, 30) scale(0.15)">
+                        <circle cx="100" cy="100" r="80" fill="none" stroke="#ffd700" stroke-width="2"/>
+                        <path d="M100,20 A80,80 0 0,1 100,180 A40,40 0 0,1 100,100 A40,40 0 0,0 100,20"
+                              fill="#ffd700"/>
+                        <circle cx="100" cy="60" r="12" fill="#1a1a2e"/>
+                        <circle cx="100" cy="140" r="12" fill="#ffd700"/>
+                    </g>
+                </svg>
+            </div>
+            <h1 class="main-title">
+                <span class="title-text">甲辰马年</span>
+                <span class="title-sub">求签问卜</span>
+            </h1>
+            <p class="subtitle">天垂象，见吉凶，圣人象之</p>
+        </header>
+
+        <!-- 输入表单 -->
+        <section class="input-section" id="inputSection">
+            <div class="form-container">
+                <div class="input-group">
+                    <label for="userName" class="input-label">
+                        <span class="label-icon">✦</span>
+                        您的姓名
+                        <span class="required">*</span>
+                    </label>
+                    <input type="text" id="userName" class="name-input" placeholder="请输入您的姓名" autocomplete="off">
+                </div>
+
+                <div class="input-group">
+                    <label for="birthYear" class="input-label">
+                        <span class="label-icon">✧</span>
+                        出生年份
+                    </label>
+                    <select id="birthYear" class="select-input">
+                        <option value="">请选择</option>
+                    </select>
+                </div>
+
+                <div class="input-group">
+                    <label for="gender" class="input-label">
+                        <span class="label-icon">✦</span>
+                        性别
+                    </label>
+                    <div class="radio-group">
+                        <label class="radio-label">
+                            <input type="radio" name="gender" value="male" class="radio-input">
+                            <span class="radio-custom"></span>
+                            <span>乾卦（男）</span>
+                        </label>
+                        <label class="radio-label">
+                            <input type="radio" name="gender" value="female" class="radio-input">
+                            <span class="radio-custom"></span>
+                            <span>坤卦（女）</span>
+                        </label>
+                    </div>
+                </div>
+
+                <div class="input-group">
+                    <label for="wishes" class="input-label">
+                        <span class="label-icon">✧</span>
+                        求签事项
+                    </label>
+                    <div class="checkbox-group">
+                        <label class="checkbox-label">
+                            <input type="checkbox" name="wish" value="career" class="checkbox-input">
+                            <span class="checkbox-custom"></span>
+                            <span>事业财运</span>
+                        </label>
+                        <label class="checkbox-label">
+                            <input type="checkbox" name="wish" value="love" class="checkbox-input">
+                            <span class="checkbox-custom"></span>
+                            <span>姻缘感情</span>
+                        </label>
+                        <label class="checkbox-label">
+                            <input type="checkbox" name="wish" value="health" class="checkbox-input">
+                            <span class="checkbox-custom"></span>
+                            <span>健康平安</span>
+                        </label>
+                        <label class="checkbox-label">
+                            <input type="checkbox" name="wish" value="study" class="checkbox-input">
+                            <span class="checkbox-custom"></span>
+                            <span>学业功名</span>
+                        </label>
+                    </div>
+                </div>
+
+                <button id="divinationBtn" class="divination-btn">
+                    <span class="btn-text">求签占卜</span>
+                    <span class="btn-icon">⚉</span>
+                </button>
+            </div>
+        </section>
+
+        <!-- 加载动画 -->
+        <div class="loading-section" id="loadingSection" style="display: none;">
+            <div class="loading-container">
+                <div class="taichi-spinner">
+                    <div class="taichi-spinner-inner"></div>
+                </div>
+                <p class="loading-text">正在为您卜卦...</p>
+                <p class="loading-sub">天命玄鸟，降而生商</p>
+            </div>
+        </div>
+
+        <!-- 结果展示 -->
+        <section class="result-section" id="resultSection" style="display: none;">
+            <div class="result-container">
+                <!-- 卦象展示 -->
+                <div class="gua-display">
+                    <div class="gua-header">
+                        <h2 class="gua-title">卦象显现</h2>
+                        <div class="gua-decoration">
+                            <span class="decoration-line"></span>
+                            <span class="decoration-symbol">☯</span>
+                            <span class="decoration-line"></span>
+                        </div>
+                    </div>
+
+                    <div class="gua-main">
+                        <div class="gua-symbol">
+                            <div class="gua-lines" id="guaLines"></div>
+                        </div>
+                        <div class="gua-name">
+                            <h3 id="guaName" class="name-main"></h3>
+                            <p id="guaNameAlt" class="name-alt"></p>
+                        </div>
+                    </div>
+
+                    <div class="gua-poem">
+                        <h4>卦辞</h4>
+                        <p id="guaPoem" class="poem-text"></p>
+                    </div>
+                </div>
+
+                <!-- 五行分析 -->
+                <div class="wuxing-analysis">
+                    <h3 class="section-title">五行分析</h3>
+                    <div class="wuxing-elements">
+                        <div class="element-item" id="elementMetal">
+                            <span class="element-icon">金</span>
+                            <div class="element-bar">
+                                <div class="element-fill metal-fill" id="metalBar"></div>
+                            </div>
+                        </div>
+                        <div class="element-item" id="elementWood">
+                            <span class="element-icon">木</span>
+                            <div class="element-bar">
+                                <div class="element-fill wood-fill" id="woodBar"></div>
+                            </div>
+                        </div>
+                        <div class="element-item" id="elementWater">
+                            <span class="element-icon">水</span>
+                            <div class="element-bar">
+                                <div class="element-fill water-fill" id="waterBar"></div>
+                            </div>
+                        </div>
+                        <div class="element-item" id="elementFire">
+                            <span class="element-icon">火</span>
+                            <div class="element-bar">
+                                <div class="element-fill fire-fill" id="fireBar"></div>
+                            </div>
+                        </div>
+                        <div class="element-item" id="elementEarth">
+                            <span class="element-icon">土</span>
+                            <div class="element-bar">
+                                <div class="element-fill earth-fill" id="earthBar"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 新年运势 -->
+                <div class="fortune-overview">
+                    <h3 class="section-title">
+                        <span class="title-icon">☽</span>
+                        甲辰马年运程
+                        <span class="title-icon">☾</span>
+                    </h3>
+
+                    <div class="fortune-cards">
+                        <div class="fortune-card">
+                            <div class="card-icon">★</div>
+                            <h4>整体运势</h4>
+                            <div class="star-rating" id="overallStars"></div>
+                            <p class="fortune-desc" id="overallDesc"></p>
+                        </div>
+
+                        <div class="fortune-card">
+                            <div class="card-icon">♕</div>
+                            <h4>事业财运</h4>
+                            <div class="star-rating" id="careerStars"></div>
+                            <p class="fortune-desc" id="careerDesc"></p>
+                        </div>
+
+                        <div class="fortune-card">
+                            <div class="card-icon">♥</div>
+                            <h4>爱情姻缘</h4>
+                            <div class="star-rating" id="loveStars"></div>
+                            <p class="fortune-desc" id="loveDesc"></p>
+                        </div>
+
+                        <div class="fortune-card">
+                            <div class="card-icon">✚</div>
+                            <h4>健康平安</h4>
+                            <div class="star-rating" id="healthStars"></div>
+                            <p class="fortune-desc" id="healthDesc"></p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 黄历宜忌 -->
+                <div class="almanac-section">
+                    <h3 class="section-title">黄历指引</h3>
+                    <div class="almanac-content">
+                        <div class="almanac-item yi-item">
+                            <h4>宜</h4>
+                            <div class="almanac-tags" id="yiTags"></div>
+                        </div>
+                        <div class="almanac-divider"></div>
+                        <div class="almanac-item ji-item">
+                            <h4>忌</h4>
+                            <div class="almanac-tags" id="jiTags"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 吉祥物与方位 -->
+                <div class="lucky-items">
+                    <div class="lucky-item">
+                        <h4>幸运颜色</h4>
+                        <div class="color-dots" id="luckyColors"></div>
+                    </div>
+                    <div class="lucky-item">
+                        <h4>幸运数字</h4>
+                        <div class="lucky-numbers" id="luckyNumbers"></div>
+                    </div>
+                    <div class="lucky-item">
+                        <h4>幸运方位</h4>
+                        <p class="lucky-direction" id="luckyDirection"></p>
+                    </div>
+                    <div class="lucky-item">
+                        <h4>吉祥物</h4>
+                        <p class="lucky-mascot" id="luckyMascot"></p>
+                    </div>
+                </div>
+
+                <!-- 详细解读 -->
+                <div class="detailed-interpretation">
+                    <h3 class="section-title">卦象详解</h3>
+                    <div class="interpretation-content">
+                        <div class="interpretation-block">
+                            <h4>象曰</h4>
+                            <p id="xiangYue" class="interpretation-text"></p>
+                        </div>
+                        <div class="interpretation-block">
+                            <h4>诗云</h4>
+                            <p id="shiYun" class="interpretation-text poem"></p>
+                        </div>
+                        <div class="interpretation-block">
+                            <h4>解析</h4>
+                            <p id="jieXi" class="interpretation-text"></p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 重新求签按钮 -->
+                <button id="resetBtn" class="reset-btn">
+                    <span class="btn-text">重新求签</span>
+                    <span class="btn-icon">↻</span>
+                </button>
+            </div>
+        </section>
+    </div>
+
+    <script src="static/script.js"></script>
+</body>
+</html>
